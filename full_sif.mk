@@ -22,6 +22,6 @@ $(call inherit-product, device/nvidia/sif/device.mk)
 # Set those variables here to overwrite the inherited values.
 PRODUCT_NAME := full_sif
 PRODUCT_DEVICE := sif
-PRODUCT_BRAND := nvidia
+PRODUCT_BRAND := NVIDIA
 PRODUCT_MANUFACTURER := NVIDIA
 PRODUCT_MODEL := SHIELD Android TV
