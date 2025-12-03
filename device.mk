@@ -19,7 +19,4 @@ ifneq ($(filter $(word 2,$(subst _, ,$(TARGET_PRODUCT))), sif sif_tab),)
 include device/nvidia/shield-common/shield.mk
 endif
 
-TARGET_TEGRA_CAMERA ?= none
-TARGET_TEGRA_DOLBY  ?= video
-
 $(call inherit-product, device/nvidia/foster/device.mk)
